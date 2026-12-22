@@ -1,0 +1,49 @@
+{
+    "prepared_by": "Kalyani",
+    "students": [
+        {
+            "name": "kalyani",
+            "marks": [
+                95,
+                92,
+                90
+            ],
+            "total": 277,
+            "grade": "A"
+        },
+        {
+            "name": "ammu",
+            "marks": [
+                88,
+                85,
+                82
+            ],
+            "total": 255,
+            "grade": "B"
+        },
+        {
+            "name": "Rahul",
+            "marks": [
+                70,
+                68,
+                75
+            ],
+            "total": 213,
+            "grade": "C"
+        },
+        {
+            "name": "Sneha",
+            "marks": [
+                60,
+                55,
+                58
+            ],
+            "total": 173,
+            "grade": "D"
+        }
+    ],
+    "supplementary_data": {
+        "college": "Malla Reddy Technical Campus",
+        "department": "Data Science"
+    }
+}
